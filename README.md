@@ -45,5 +45,4 @@ python -m voice_agent.main console
 | *"What dining options are available?"* | Returns dining information from the PDF |
 | *"I need help from the front desk"* | Recommends contacting the front desk |
 
----
-Copyright©️ Codebasics Inc. All rights reserved.
+
